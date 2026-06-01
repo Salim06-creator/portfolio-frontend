@@ -1,0 +1,97 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fa;
+}
+
+/* Navbar */
+.navbar {
+  padding: 15px 0;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-title {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.hero-text {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+/* Section Titles */
+.section-title {
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Cards */
+.custom-card {
+  border: none;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Skills */
+.skill-card {
+  padding: 30px;
+  text-align: center;
+}
+
+/* Projects */
+.project-card {
+  padding: 20px;
+}
+
+/* Contact */
+.contact-section {
+  background: #0f172a;
+  color: white;
+}
+
+/* Footer */
+.footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+/* Profile Image */
+.profile-image {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border: 5px solid white;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 30px;
+  padding: 10px 25px;
+}
+
+/* Social Icons */
+a {
+  transition: 0.3s;
+}
+
+a:hover {
+  opacity: 0.7;
+}
